@@ -1,2 +1,2 @@
-GOLD LAB QA2366 - foreground PAPER pending and portfolio P/L QA only.
-SHA256: 4237D6CE052171F3FCA65784B50AC069AAC3553F33D0B19A7A405F371011F266
+﻿# GOLD LAB QA2394
+Private owner connection test only. Existing Google member sign-in and automatic FCM connection check. Market alerts in the central queue are not enabled. Not the Google Play production application.
